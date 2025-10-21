@@ -10,7 +10,7 @@
 ## Integrantes
 - Santiago Suárez Ramírez  
 - Miguel Jaramillo Hurtado  
-- Nicolás
+- Nicolás Mendosa
 
 ---
 
