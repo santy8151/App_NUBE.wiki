@@ -1,60 +1,57 @@
-Modelo de Negocio
+# Business Model / Modelo de Negocio
 
-El modelo de negocio de la plataforma se basa en ofrecer una página web que integre los mejores juegos en línea, accesibles de forma gratuita, acompañada de un sistema inteligente de anuncios administrado mediante una estructura de datos tipo árbol binario.
-Este sistema permite optimizar la selección, organización y visualización de los anuncios según la prioridad de cada anunciante y la interacción de los usuarios dentro del sitio.
+The business model of the platform is based on offering a **web page that integrates the best online games**, freely accessible, combined with an **intelligent advertising system** managed through a **binary tree data structure**.  
+This system optimizes the **selection, organization, and display** of ads according to each advertiser’s priority and user interaction on the site.
 
-Propuesta de valor
+---
 
-Proporcionar una plataforma web con una amplia selección de los mejores juegos, accesible desde cualquier dispositivo y con un rendimiento eficiente.
-Al mismo tiempo, los anunciantes obtienen un espacio publicitario donde sus anuncios se muestran de forma ordenada, dinámica y priorizada mediante estructuras de datos que maximizan la relevancia y el retorno de inversión.
+## Propuesta de Valor
 
-Componentes principales
+Provide a web platform with a wide selection of top-quality online games, accessible from any device with efficient performance.  
+At the same time, advertisers gain a dynamic and structured advertising space, where their ads are displayed in an organized and prioritized way using data structures that **maximize relevance and return on investment**.
 
-Usuarios: acceden gratuitamente a los juegos alojados en la plataforma.
+---
 
-Anunciantes: publican sus anuncios dentro del sitio, pagando por visualizaciones o clics.
+## Componentes Principales
 
-Sistema de anuncios: utiliza un árbol binario donde cada nodo representa un anuncio, ordenado por un valor de prioridad (priority_score).
+- **Usuarios:** access the games hosted on the platform for free.  
+- **Anunciantes:** publish their ads on the site, paying for impressions or clicks.  
+- **Sistema de anuncios:** uses a **binary tree**, where each node represents an ad ordered by a `priority_score`.  
+  - This value is calculated based on the advertiser's budget, CTR performance, and display frequency.  
+  - The tree allows selecting the ad with the highest priority in logarithmic time **O(log n)**, ensuring fast and efficient rotation.  
+- **Administrador:** manages campaigns, monitors metrics, and adjusts algorithm parameters.
 
-Este valor se calcula a partir del presupuesto del anunciante, su rendimiento (CTR) y la frecuencia de visualización.
+---
 
-El árbol permite seleccionar el anuncio con mayor prioridad en tiempo logarítmico O(log n), garantizando rapidez y rotación eficiente.
+## Fuentes de Ingreso
 
-Administrador: gestiona las campañas, supervisa métricas y ajusta parámetros del algoritmo de prioridad.
+- **Publicidad dinámica:** ads displayed within games or on main pages (CPM or CPC model).  
+- **Suscripciones premium:** for users who wish to remove ads or access exclusive games.  
+- **Micropagos:** purchase of credits or tokens to unlock levels, advantages, or rewards.  
+- **Alianzas comerciales:** partnerships with game developers or gaming brands to promote products.
 
-Fuentes de ingreso
+---
 
-Publicidad dinámica: anuncios dentro de los juegos y en las pantallas principales (modelo CPM o CPC).
+## Funcionamiento del Sistema de Anuncios
 
-Suscripciones premium: para usuarios que deseen eliminar anuncios o acceder a juegos exclusivos.
+1. Each new ad is inserted as a node within the binary tree.  
+2. The tree is ordered according to the assigned priority (for example, higher budget or better performance).  
+3. When an ad needs to be displayed, the system traverses the tree to find the node with the **highest available priority**.  
+4. After each impression or click, the priority is recalculated, and the tree automatically rebalances.  
+5. This ensures a **fair, efficient, and real-time** ad rotation process.
 
-Micropagos: compra de créditos o tokens para desbloquear niveles, ventajas o recompensas especiales.
+---
 
-Alianzas comerciales: acuerdos con desarrolladores o marcas de videojuegos para promover sus productos.
+##  Ventajas Competitivas
 
-Funcionamiento del sistema de anuncios
+- **Optimización del rendimiento:** efficient use of data structures for quick searches and updates.  
+- **Mayor rentabilidad:** prioritization of ads with better return or higher investment.  
+- **Escalabilidad:** easy integration with external game APIs or advertising platforms.  
+- **Experiencia fluida:** reduced loading times and relevant ads that do not disrupt gameplay.
 
-Cada nuevo anuncio se inserta como un nodo dentro del árbol binario.
+---
 
-El árbol se ordena según la prioridad asignada (por ejemplo, mayor presupuesto o mejor rendimiento).
+##  Sostenibilidad del Modelo
 
-Cuando se requiere mostrar un anuncio, el sistema recorre el árbol para encontrar el nodo con mayor prioridad disponible.
-
-Después de cada impresión o clic, se recalcula la prioridad y el árbol se reequilibra automáticamente.
-
-Este proceso asegura una rotación justa, eficiente y en tiempo real.
-
-Ventajas competitivas
-
-Optimización del rendimiento: uso de estructuras de datos eficientes para búsquedas y actualizaciones rápidas.
-
-Mayor rentabilidad: priorización de anuncios con mejor retorno o mayor inversión.
-
-Escalabilidad: integración sencilla con APIs de juegos o plataformas publicitarias externas.
-
-Experiencia fluida: tiempos de carga reducidos y anuncios relevantes sin afectar la jugabilidad.
-
-Sostenibilidad del modelo
-
-El proyecto busca ser sostenible mediante un equilibrio entre el acceso gratuito y los mecanismos de monetización.
-A medida que crece la base de usuarios, el sistema de anuncios podrá ajustarse para mejorar tanto la experiencia del jugador como la rentabilidad general de la plataforma.
+The project seeks sustainability through a balance between **free access** and **monetization mechanisms**.  
+As the user base grows, the ad system can be adjusted to improve both the **player experience** and the **overall profitability** of the platform.
