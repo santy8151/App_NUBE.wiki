@@ -38,14 +38,14 @@ Implementaciones de:
 - Listas o colas para gestión de usuarios  
 - Posible uso de mapas hash para búsquedas rápidas
 
-### 7. [Frontend](#)
+### 7. [Front end](#)
 Diseño y desarrollo de la interfaz de usuario.
 
 - **Figma:** prototipado de la interfaz y flujo visual.  
 - **Angular:** implementación web del diseño con conexión al backend.
 
 ### 8. [Conexión Spring Boot](#)
-Integración del backend desarrollado en Java con el framework **Spring Boot** para gestionar controladores, servicios y endpoints REST que permitan la comunicación entre el frontend y la base de datos.
+Integración del backend desarrollado en Java con el framework **Spring Boot** para gestionar controladores, servicios y endpoints REST que permitan la comunicación entre el front end y la base de datos.
 
 ---
 
@@ -67,7 +67,7 @@ Desarrollar una aplicación web funcional que consuma una API de videojuegos y a
 ## Objetivos Específicos
 - Aplicar estructuras de datos (árboles binarios, listas, colas, mapas) en la gestión interna del sistema.  
 - Desarrollar un backend en Java que administre los datos y la lógica de negocio.  
-- Crear un frontend interactivo en Angular conectado al backend.  
+- Crear un front end interactivo en Angular conectado al backend.  
 - Implementar un modelo de negocio sostenible basado en publicidad inteligente.  
 - Documentar el proyecto de forma estructurada en una Wiki dentro de GitHub.
  
