@@ -1,4 +1,4 @@
-# Business Model / Modelo de Negocio
+# Modelo de Negocio
 
 The business model of the platform is based on offering a **web page that integrates the best online games**, freely accessible, combined with an **intelligent advertising system** managed through a **binary tree data structure**.  
 This system optimizes the **selection, organization, and display** of ads according to each advertiser’s priority and user interaction on the site.
