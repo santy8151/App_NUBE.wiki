@@ -72,10 +72,5 @@ Desarrollar una aplicación web funcional que consuma una API de videojuegos y a
 - Crear un frontend interactivo en Angular conectado al backend.  
 - Implementar un modelo de negocio sostenible basado en publicidad inteligente.  
 - Documentar el proyecto de forma estructurada en una Wiki dentro de GitHub.
-
----
-
-Materia: *Estructura de Datos*  
-Proyecto: *LinkGamebug*  
-Universidad Pontificia Bolivariana 
+ 
 
