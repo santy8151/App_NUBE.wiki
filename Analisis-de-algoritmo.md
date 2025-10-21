@@ -37,7 +37,3 @@ Este documento recoge los Requisitos No Funcionales (RNF) principales de la prop
 
 ---
 
-### Cómo usar
-- Copia este archivo como `RNF_Plataforma_Juegos_Cloud_BigO.md` y pégalo en tu repositorio GitHub.
-- Si quieres que lo exporte en otro formato (CSV, .md con frontmatter, o README listo para GitHub), dímelo.
-
