@@ -1,5 +1,3 @@
-# LinkGamebug
-
 ## Materia
 **Estructura de Datos**
 
